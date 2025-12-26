@@ -16,6 +16,8 @@ OWASP Top 10 한국어 번역에 관심을 가져주셔서 감사합니다. 기�
 4. 번역 대상 파일 목록은 [2025/docs/en](https://github.com/owasp-kr/Top10/tree/master/2025/docs/en)에 위치합니다.  
    번역을 시작하기 전에 원문 전체를 정독하여 문맥을 충분히 이해하시기 바랍니다.  
 
+5. PR과 Commit message는 OWASP Global에서 이해할 수 있게, 영어로 작성함을 원칙으로 합니다.
+
 5. 번역이 완료된 후에는 Draft PR을 일반 PR로 전환하고, 리뷰어(서울 챕터 리더)의 피드백을 반영하여 병합합니다.
 
 예를 들어 `0x00_2025-Introduction.md` 파일을 번역하고자 한다면, [샘플 PR](https://github.com/owasp-kr/Top10/pull/1)을 참고하여 동일한 형식으로 PR을 생성한 후 작업을 진행하시기 바랍니다.
