@@ -9,7 +9,7 @@
 번역해야 하는 파일 리스트는 ([2025/docs/en](https://github.com/owasp-kr/Top10/tree/master/2025/docs/en))에 위치하고 있습니다.
 작업하시기 전에 전체 맥락 이해를 위해 원문 전체를 정독하여 주시길 바랍니다. 번역 완료 후 일반 PR을 전환하고, 리뷰어(서울 챕터의 리더)의 피드백을 반영하여 병합합니다.
 
-예를 들어 `0x00_2025-Introduction.md` 파일을 작업하고 싶으시다면 다음과 같은 [샘플 PR](https://github.com/owasp-kr/Top10/pull/1)을 작성한 뒤 작업을 진행해주세요.
+예를 들어 `0x00_2025-Introduction.md` 파일을 작업하고 싶으시다면 다음과 같은 [샘플 PR](https://github.com/owasp-kr/Top10/pull/1)을 작성한 뒤 작업을 진행해주세요. 기여자를 식별할 수 있게 원하신다면, 깃헙의 이름을 실명으로 기재해주세요.
 
 ## 번역 가이드라인
 
