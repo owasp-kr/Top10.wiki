@@ -44,7 +44,7 @@ OWASP Top 10 한국어 번역에 관심을 가져주셔서 감사합니다. 기�
 - 통용되는 번역어가 없을 경우, 음차 + 원문 병기 방식을 적용한다.
   - 예: 스플리트 키(split key)
 - 두문자어(Acronym)는 원문 그대로 사용하며, 첫 등장 시 전체 표현을 병기하는 것을 권장한다.
-  - 예: 확장 가능한 벡터 그래픽(Scalable Vector Graphics; SVG)  
+  - 예: 확장 가능한 벡터 그래픽(Scalable Vector Graphics, SVG)  
 - 고유 명사는 [TTA 정보통신용어사전](https://terms.tta.or.kr/main.do)의 표기를 따른다.
 
 ### 4. 외부 문서 원문 유지
